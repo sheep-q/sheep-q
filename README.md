@@ -2,10 +2,6 @@
 
 ### A seasoned Swift developer
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sheep-q&label=Profile views&color=0e75b6&style=flat" alt="sheep-q" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sheep-q" alt="sheep-q" /></a> </p>
-
 - 🔭 I'm currently working on **Working on a Workforce Management Platform on iOS — focusing on scalable architecture, predictable state management, and features that won’t break on Monday morning.**
 
 - 🌱 I'm currently learning **Going deeper into TCA, modularization at scale, and how to make apps launch faster than users can blink 👀**
@@ -73,9 +69,4 @@
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-plain.svg" alt="xamarin" width="40" height="40"/>
   </a>
 </p>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sheep-q&show_icons=true&locale=en&layout=compact" alt="sheep-q" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sheep-q&show_icons=true&locale=en" alt="sheep-q" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sheep-q&" alt="sheep-q" /></p>
 
